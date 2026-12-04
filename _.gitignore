@@ -1,0 +1,28 @@
+# Data (raw dataset lives in AWS S3, not in git)
+*.csv
+data/
+
+# MLflow local tracking store and artifacts
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Secrets / credentials
+.env
+*.pem
+.aws/
+
+# Python / virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
